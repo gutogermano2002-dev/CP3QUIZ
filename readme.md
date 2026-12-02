@@ -33,7 +33,7 @@ O **CP3 Quiz** é uma aplicação interativa de perguntas e respostas. O sistema
 ## 🎥 Vídeo de Demonstração
 
 Assista à explicação detalhada do código fonte e ao funcionamento da aplicação em execução:
-👉 **[Link para o Vídeo do Projeto](https://seu-link-do-video-aqui.com)**
+👉 **[Link para o Vídeo do Projeto](https://drive.google.com/file/d/1gCTnYtrPQV4f27Z5RBc-n3nhCCctiJBp/view?usp=sharing)**
 
 ---
 
